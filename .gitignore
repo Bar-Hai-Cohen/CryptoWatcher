@@ -1,0 +1,27 @@
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+out/
+*.iml
+
+# macOS
+.DS_Store
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+CryptoWatcher
+
+# Runtime files (optional)
+portfolio.json
+cache.json
